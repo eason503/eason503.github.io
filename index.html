@@ -453,6 +453,71 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 ---------------------------------------------------------------- */
 var PROJECTS = [
   {
+    id: "flexcontrol",
+    wh: {"what": "An assistive attachment that lets a gamer with very limited arm and finger movement use a standard game controller, as part of a team of five.", "how": "Ranked the client's needs, sketched, prototyped and modelled my own concept in SolidWorks, then scored all five team concepts in a weighted decision matrix.", "result": "FlexControl ranked first at 8.33/10. It is one 3D-printed part that clips onto a joystick, and it costs about $0.40 to make."},
+    title: "FlexControl adaptive controller",
+    area: "Assistive design",
+    date: "Nov to Dec 2026",
+    summary: "A 3D-printable attachment that turns big arm movements into small joystick and button inputs, so a gamer with limited hand mobility can play on a standard controller.",
+    role: "Team of 5, APSC 100 Module 3",
+    tools: ["SolidWorks parts and assemblies", "Needs analysis", "Sketching and physical prototyping", "Weighted decision matrix", "Technical memo"],
+    image: "images/m3-cover.jpg",
+    fit: "contain",
+    alt: "Left: my Joystick Button Presser concept in SolidWorks. Right: the team's final FlexControl design, a button presser and a joystick extender",
+    doc: [
+      { h: "Brief", p: [
+        "Our client has severely limited movement in his arms after a spinal injury. Standard game controllers expect small, precise thumb and finger movements, which he cannot make.",
+        "Our team chose the video game controller challenge: design a device that lets him, and others with limited motor function, use the joysticks and buttons of an ordinary controller."
+      ] },
+      { h: "Needs", p: [
+        "We ranked needs from the client's interview, an occupational therapist's advice and universal design principles."
+      ], list: [
+        "Must work with his range of motion, turning large arm movements into fine controller inputs.",
+        "Must operate the joystick and the buttons or d-pad.",
+        "Must be easy to put on and take off without help, and fit different controllers.",
+        "Should be comfortable for long sessions, light (100 g or less preferred) and strong.",
+        "Must cost no more than $20 to make."
+      ] },
+      { h: "My concept: Joystick Button Presser", p: [
+        "Each of us took one of the team's five ideas from sketch to prototype to CAD. Mine was the Joystick Button Presser: a tall cap that slips over the joystick so forward and sideways arm movement tilts the stick, plus a separate hand-held pusher for the face buttons, based on the typing tool the client already uses. An anti-slip mat keeps the controller still.",
+        "I built a quick prototype from craft sticks, wire and modelling clay to test the height and grip, then modelled it in SolidWorks as an assembly: a base that sits over the controller with a cross-shaped slot, and a lever with a round pad on top.",
+        "The prototype showed the bent structure at the base was hard to make by hand. That is exactly where CAD and 3D printing help."
+      ] },
+      { h: "Choosing the design", p: [
+        "We scored all five concepts against seven criteria. Ease of use and comfort carry two thirds of the weight, because a cheap or versatile device is worthless if the client cannot use it comfortably. The original weights summed to 90%, so we divided each by 0.9 to normalize them to 100%."
+      ], table: {
+        head: ["Criterion", "Weight", "FlexControl", "Push Stick Pull Press", "Joystick Button Presser (mine)", "Stretchy Strap", "Roller Presser"],
+        rows: [
+          ["Ease of use", "44.4%", "8", "7", "8", "6", "5"],
+          ["Comfort", "22.2%", "7", "7", "7", "10", "7"],
+          ["Weight", "11.1%", "10", "9", "6", "4", "8"],
+          ["Adaptability", "5.6%", "10", "10", "3", "10", "8"],
+          ["Durability", "5.6%", "8", "8", "7", "7", "5"],
+          ["Cost", "5.6%", "10", "6", "9", "2", "10"],
+          ["Simplicity", "5.6%", "10", "10", "7", "5", "10"],
+          ["Weighted score /10", "100%", "8.33", "7.56", "7.22", "6.67", "6.50"]
+        ]
+      }, after: [
+        "My concept tied FlexControl on ease of use and comfort but lost on weight and adaptability: a base sized to one controller would not fit others. FlexControl is a single small clip-on part, so it is lighter, cheaper and fits more controllers."
+      ] },
+      { h: "Final design: FlexControl", p: [
+        "FlexControl is a pair of long handles. The button presser is held like a pen to press face buttons. The joystick extender clips onto the base of the thumbstick, so tilting the handle with the whole hand tilts the stick.",
+        "Each handle is an open frame: outer rails resist bending, diagonal ribs brace the frame, and the openings between them cut material. One unit costs about $0.40 to print, or $40 for 100."
+      ] },
+      { h: "What I learned", p: [
+        "Designing for one real person changes what matters. The scores came from his needs, not from what was easiest to build.",
+        "My own concept lost, and the matrix showed exactly why: it was tied to one controller and heavier than it needed to be. Weight and adaptability are now things I check early.",
+        "Our scores are team estimates, not measurements. The next step is printing FlexControl and testing its fit on different controllers, its comfort and how easily it goes on and off."
+      ] }
+    ],
+    gallery: [
+      { src: "images/m3-sketch.jpg", cap: "My first sketch: a joystick cap, a button pusher and an anti-slip mat" },
+      { src: "images/m3-prototype.jpg", cap: "My physical prototype from craft sticks, wire and modelling clay" },
+      { src: "images/m3-cad.jpg", cap: "My SolidWorks assembly: base with a cross slot and a lever with a round pad" },
+      { src: "images/m3-flexcontrol.jpg", cap: "Team final design: the FlexControl button presser and joystick extender" }
+    ]
+  },
+  {
     id: "bike-lane-proposal",
     wh: {"what": "Recommended which of four routes the City of Vancouver should build as its next protected bike lane, as part of a team of five.", "how": "Built a weighted decision matrix scoring 10 criteria for 8 stakeholder groups, normalized the weights, stress-tested it with scenarios, and used City counter data for demand, cost and emissions estimates.", "result": "The Powell Street Greenway ranked first for all seven weighted stakeholder groups: 7.35/10 against 6.04 for the next route, and it stayed ahead in every scenario tested."},
     title: "Closing the Powell Street gap",
