@@ -1,7 +1,7 @@
 /* Small WebGL viewer for the keychain part (no library).
    var v = KeychainViewer(canvas);  v.draw({ rx, ry, x, y, size, cut, finish, box })
    size: part height as a share of the canvas height. cut: 0 to 1, how much is printed.
-   finish: 0 steel, 1 green, 2 printed plastic (or a blend between them as [from, to, mix]).
+   finish: 0 steel, 1 copper, 2 printed plastic (or a blend between them as [from, to, mix]).
    box: opacity of the bounding box. Returns null if the browser has no WebGL. */
 (function () {
   var VS = "attribute vec3 p;attribute vec3 n;uniform mat3 R;uniform vec4 T;uniform float asp;varying vec3 vN;varying vec3 vW;varying float vY;" +
@@ -30,7 +30,7 @@
     "c=c/(1.+c*.28);gl_FragColor=vec4(pow(c,vec3(1./1.9)),1.);}";
   var FIN = [
     { c: [.58, .585, .57], m: [1, .12, 0] },
-    { c: [.13, .42, .2], m: [.85, .16, 0] },
+    { c: [.93, .47, .27], m: [1, .15, 0] },
     { c: [.86, .74, .53], m: [0, .75, 1] }
   ];
   var mesh;
@@ -87,7 +87,7 @@
       gl.uniform3fv(U.colA, a.c); gl.uniform3fv(U.colB, b.c); gl.uniform3fv(U.matA, a.m); gl.uniform3fv(U.matB, b.m); gl.uniform1f(U.mx, f[2]);
       gl.uniform1f(U.line, 0); bind(vb); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib);
       gl.drawElements(gl.TRIANGLES, m.n, gl.UNSIGNED_SHORT, 0);
-      if (o.box > .01) { gl.uniform1f(U.line, 1); gl.uniform4f(U.box, .53, .76, .61, o.box); bind(lb); gl.drawArrays(gl.LINES, 0, 24); }
+      if (o.box > .01) { gl.uniform1f(U.line, 1); gl.uniform4f(U.box, .94, .82, .46, o.box); bind(lb); gl.drawArrays(gl.LINES, 0, 24); }
     } };
     return api;
   };
